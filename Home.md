@@ -71,7 +71,7 @@ Only one solution
   - Client
 
 
-# Design Steps
+# Design Ideas
 - Possible Features that we want
 - Understand the strucutre of Agile/Scrum (roadmap -> themes -> epics/user stories -> tasks [bug, issue, enhancement, idea, single depth subtask, multi-link tasks])
 - Custom Fields that can be made required or optional (for example Estimations)
