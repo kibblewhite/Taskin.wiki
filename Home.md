@@ -34,6 +34,7 @@ Multi-Tenant
 ## It's not a micro-service - do we use gRPC ?
 - Contracts?
 - We already know gRPC...
+- Alternative from gRPC, CoreWCF?
 
 
 ## Depends on infrastructure?
@@ -47,14 +48,16 @@ Multi-Tenant
 Communications: API <--> UI
 - Restful (Swagger)
 - We would like to retain a contract-first API
-  - Using CoreWCF it can be done
+  - Can it be done using CoreWCF?
   - https://corewcf.github.io/blog/2022/04/13/webhttp
 
 The Running Infrastructure
 - docker-compose up -d
 
 > And that's it... Super easy for anyone to run with Docker installed
+
 > _-f docker-compose.yml -f docker-compose.override.yml_
+
 > They could generate/purchase their SSL certificates and change settings in the docker-compose.override.yml, but this is still super easy
 
 ## Solution + CSProjects
@@ -65,13 +68,14 @@ Only one solution
   - Mapping
   - Validation (Backend)
   - Models
-  - API (thin just forwards the restful api calls to the logic layer)
+  - API (includes Startup / thin just forwards the restful api calls to the logic layer)
 - Client
   - Pages
   - Dialogs
   - Mapping
   - Validation (UI)
   - Resource File (Only in English) Q? Do we use multiple resource files?
+  - Web (Startup)
 - Testing
   - Server
   - Client
