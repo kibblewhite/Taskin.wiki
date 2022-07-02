@@ -27,6 +27,7 @@ Multi-Tenant
 - Entity Framework Core (ORM)
 - Swagger
 - CoreWCF
+  - Investigation and POC required (i.e does it work in combination with JWT, HTTP authentication?)
 
 
 ## It's not a micro-service - do we use gRPC ?
