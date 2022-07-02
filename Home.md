@@ -27,6 +27,7 @@ Multi-Tenant
 - Entity Framework Core (ORM)
 - Swagger
 - CoreWCF
+  - This will also provide the contract-first approach to the API
   - Investigation and POC required (i.e does it work in combination with JWT, HTTP authentication?)
 
 
