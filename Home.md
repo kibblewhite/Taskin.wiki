@@ -26,6 +26,7 @@ Multi-Tenant
 - PostgreSQL
 - Entity Framework Core (ORM)
 - Swagger
+- CoreWCF
 
 
 ## It's not a micro-service - do we use gRPC ?
@@ -43,6 +44,9 @@ Multi-Tenant
 
 Communications: API <--> UI
 - Restful (Swagger)
+- We would like to retain a contract-first API
+  - Using CoreWCF it can be done
+  - https://corewcf.github.io/blog/2022/04/13/webhttp
 
 The Running Infrastructure
 - docker-compose up -d
