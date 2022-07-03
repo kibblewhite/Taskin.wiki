@@ -116,3 +116,8 @@ Create Sprint 01 (start date, completed date)
 - Include/link a task from a user-story
 Release Date -> Sprints -> Tasks (Measure Time)
 
+
+## Next steps...
+- Let's ask if we know any other csharp developers who want to get involved.
+- Can we find a product manager who is happy to offer some help and guidance in getting this project more organised.
+
