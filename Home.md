@@ -120,5 +120,5 @@ Release Date -> Sprints -> Tasks (Measure Time)
 ## Next steps...
 - Let's ask if we know any other csharp developers who want to get involved.
 - Can we find a product manager who is happy to offer some help and guidance in getting this project more organised.
-  - Need to break up the [initial task planner](https://github.com/users/kibblewhite/projects/2/views/1) into actual tasks and delegate those tasks between us.
+  - Need to break up the [initial task planner](https://github.com/users/kibblewhite/projects/2/views/1) into actual tasks and delegate those tasks between us (Note the link provided here is accessible to project members only)
 
