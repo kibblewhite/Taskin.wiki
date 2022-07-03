@@ -13,9 +13,10 @@ Multi-Tenant
   - Pay for hosting
   - Everything is unlimited always
   - No feature requests
+  - Accept optional "Pay What It's Worth" into Paypal or other payment gateway/s.
 
 
-## Authentication of Users primarily using SSO via LDAP (https://www.openldap.org/)
+## Authentication of Users primarily using [SSO via LDAP](https://www.openldap.org/)
 - Mixed with standard authenticated users from the local database
 - Generate JWT
 
@@ -31,15 +32,15 @@ Multi-Tenant
   - Investigation and POC required (i.e does it work in combination with JWT, HTTP authentication?)
 
 
-## It's not a micro-service - do we use gRPC ?
-- Contracts?
-- We already know gRPC...
+## It's not a micro-service - do we still use gRPC?
+- Advantages for us are the implementation of Contracts that gRPC brings.
+- We already know gRPC
 - Alternative from gRPC, CoreWCF?
 
 
 ## Depends on infrastructure?
 - Monolithic Service
-- N-Tier Layered // Separated Assembly/DLL Projects // But no micro-services
+- N-Tier Layered // Separated Assembly/DLL Projects // But no micro-services, we need to keep the infrastructure simple and easy to run.
   - UI (Blazor)
   - API
   - Database w/Models (ORM)
@@ -83,7 +84,7 @@ Only one solution
 
 # Design Ideas
 - Possible Features that we want
-- Understand the strucutre of Agile/Scrum (roadmap -> themes -> epics/user stories -> tasks [bug, issue, enhancement, idea, single depth subtask, multi-link tasks])
+- Understand the strucutre of Agile/Scrum (roadmap -> themes -> epics/user stories -> tasks [bug, issue, enhancement, idea, single depth subtask relations, but with multi-linked tasks relations])
 - Custom Fields that can be made required or optional (for example Estimations)
 - Simple time tracking field(s) - ability to add multi-time tracking entries per user
 
@@ -92,14 +93,14 @@ Only one solution
   - Table/Listing View
 
 - Free Text Fields
-  - Markdown or JSON (EditorJS)
+  - Markdown or JSON (using EditorJS)
 
 
 - Update the email address and password of the current logged-in user
 - Some basic user administration for the local database users
 - Basic email notifications (via SMTP only - use SparkPost for free)
 
-- Account creation process - creates their own tenancy in the system - first-time registraion for that email address, ask for tenancy details such as the business name
+- Account creation process - creates their own tenancy in the system - first-time registration for that email address, ask for tenancy details such as the business name
   - In the database, this will create a tenancy id used for managing resources in that tenancy.
   - Only an administrative and standard user role (role(s) value is stored in the JWT)
   - ??? Can not create any more accounts/users (unless via SSO) until SMTP settings are entered ???
