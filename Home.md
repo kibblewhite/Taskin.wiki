@@ -26,7 +26,7 @@ Multi-Tenant
 - Blazor + MudBlazor
 - SQLite (File-Based Storage DB)
   - https://www.sqlite.org/whentouse.html
-  - Tools: SQLite and SQL Server Compact Toolbox (by ErikEJ)[https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox]
+  - Tools: SQLite and SQL Server Compact Toolbox ([by ErikEJ](https://marketplace.visualstudio.com/items?itemName=ErikEJ.SQLServerCompactSQLiteToolbox))
 - Entity Framework Core (ORM)
 - Swagger
 - CoreWCF
