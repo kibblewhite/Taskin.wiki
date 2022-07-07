@@ -24,7 +24,8 @@ Multi-Tenant
 ## Tech Stack:
 - .NET 7 C# 11
 - Blazor + MudBlazor
-- PostgreSQL
+- SQLite (File-Based Storage DB)
+  - https://www.sqlite.org/whentouse.html
 - Entity Framework Core (ORM)
 - Swagger
 - CoreWCF
@@ -96,7 +97,7 @@ Only one solution
   - Markdown or JSON (using EditorJS)
 
 
-- Update the email address and password of the current logged-in user
+- Update the email address and password of the currently logged-in user
 - Some basic user administration for the local database users
 - Basic email notifications (via SMTP only - use SparkPost for free)
 
@@ -119,6 +120,6 @@ Release Date -> Sprints -> Tasks (Measure Time)
 
 ## Next steps...
 - Let's ask if we know any other csharp developers who want to get involved.
-- Can we find a product manager who is happy to offer some help and guidance in getting this project more organised.
+- Can we find a product manager, happy to offer some help and guidance in getting this project more organised.
   - Need to break up the [initial task planner](https://github.com/users/kibblewhite/projects/2/views/1) into actual tasks and delegate those tasks between us (Note the link provided here is accessible to project members only)
 
